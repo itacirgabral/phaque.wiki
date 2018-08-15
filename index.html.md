@@ -1,3 +1,4 @@
+![front page](img/peaceindex.jpg "Index Of Peace")
 ```html
 <!DOCTYPE html>
 <html lang="pt-br">
