@@ -1,4 +1,4 @@
-#Bem vindo à wiki da phalangx query
+#Bem vindo à wiki da Phalanx Query
 Esta é a documentação do projeto [phaque](https://github.com/itacirgabral/phaque)
 
 ## Pilha de execução
