@@ -1,4 +1,4 @@
-![setup](https://user-images.githubusercontent.com/6052177/44172882-6854b100-a0ac-11e8-89aa-734e7e14ddfa.jpg)
+![front page](img/peaceindex.jpg "Index Of Peace")
 ```html
 <!DOCTYPE html>
 <html lang="pt-br">
@@ -23,5 +23,3 @@ Os navegadores suportam a função de ocupar a tela toda, porém essa disposiç�
 
 ## canvas
 A tela fica dividida em duas partes, uma possui o canvas, que é onde o webgl acaba desenhando suas imagens. Outra é o desenho de referência
-
-![setup](img/setup.jpg "index.html")
