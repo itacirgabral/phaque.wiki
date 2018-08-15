@@ -2,7 +2,7 @@
 Esta é a documentação do projeto [phaque](https://github.com/itacirgabral/phaque)
 
 ## Pilha de execução
-Os arquivos são executados nesta sequencia
+Os arquivos são carregados nesta sequencia:
 1. index.html
 2. mainloop.js
 3. razer.js
