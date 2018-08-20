@@ -18,6 +18,8 @@ const padMap = {
 Módulos possuem escopo separado do global, suas variáveis são locais a menos que explicitamente exportadas. A função é executada dentro do `mainloop` 60 vezes por segundo, para evitar o coletor de lixo a função não cria um novo objeto, ela atualiza os valores da variável local `padMap` passada por referência.
 
 ```javascript
+const halfPI = Math.PI * 0.5
+
 export default function () {
   const pads = navigator.getGamepads()
   if (pads[0]) {
