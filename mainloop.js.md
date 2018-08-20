@@ -1,3 +1,32 @@
 `mainloop.js` é responsável por criar o loop de jogo. O ambiente de execução do javascript é construído para ser não bloqueante e com chamadas de eventos. Porém esta não é a dinâmica mais apropriada.
+
 * O gamepad não possui eventos, é necessário executar uma função periodicamente para fazer a leitura dos botões pressionados.
 * As animações precisam ser construídas discretamente desenhando cada frame na tag canvas
+
+```javascriopt
+let snapad
+let scene
+let hand
+
+const _gl = (function * () {
+  while (true) {
+    // pause-resume generator
+    yield
+
+    // read gamepad
+    snapad = gamepad()
+
+    // articulate interface
+    scene = framer()
+    hand = scene(snapad)
+
+    // webgl draw
+    drawgl(hand)
+
+    // loop
+    window.requestAnimationFrame(gl)
+  }
+})()
+_gl.next()
+const gl = _gl.next.bind(_gl)
+```
