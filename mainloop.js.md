@@ -30,3 +30,5 @@ const _gl = (function * () {
 _gl.next()
 const gl = _gl.next.bind(_gl)
 ```
+
+`snapad` é uma leitura da configuração que se encontra o gamepad. `scene` é uma função que interpreta os estados da interface de controle do gamepad em uma nova configuração de mãos. `hand` é um json que representa as posições e ângulos das falanges de uma mão e será desenhando na tag canvas pela função `drawgl`.
