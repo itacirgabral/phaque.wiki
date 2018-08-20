@@ -1,5 +1,5 @@
-```js
-{
+```javascript
+const padMap = {
   alpha, beta, gamma, eta,
   theta, phi,
   spin,
@@ -8,5 +8,4 @@
   imgInc, imgDec,
   save, reset
 }
-
 ```
