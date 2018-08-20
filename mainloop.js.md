@@ -3,7 +3,7 @@
 * O gamepad não possui eventos, é necessário executar uma função periodicamente para fazer a leitura dos botões pressionados.
 * As animações precisam ser construídas discretamente desenhando cada frame na tag canvas
 
-```javascriopt
+```javascript
 let snapad
 let scene
 let hand
