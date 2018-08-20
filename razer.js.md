@@ -1,4 +1,4 @@
-```json
+```js
 {
   alpha, beta, gamma, eta,
   theta, phi,
