@@ -32,3 +32,8 @@ const gl = _gl.next.bind(_gl)
 ```
 
 `snapad` é uma leitura da configuração que se encontra o gamepad. `scene` é uma função que interpreta os estados da interface de controle do gamepad em uma nova configuração de mãos. `hand` é um json que representa as posições e ângulos das falanges de uma mão e será desenhando na tag canvas pela função `drawgl`.
+
+## 60FPS
+`requestAnimationFrame` executa a função `gl` na próxima vez que a tela for atualizada, isto pode acontecer a cada cerca de 16 milissegundos. Se o navegador estiver sobrecarregado pode levar mais tempo, se possuir um monitor com uma taxa de atualização melhor pode levar menos tempo.
+
+Esta função garante que não serão gastos processamentos com atualizações que não serão desenhadas na tela.
