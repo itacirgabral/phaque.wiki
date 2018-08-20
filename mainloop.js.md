@@ -1,1 +1,3 @@
-asdf
+`mainloop.js` é responsável por criar o loop de jogo. O ambiente de execução do javascript é construído para ser não bloqueante e com chamadas de eventos. Porém esta não é a dinâmica mais apropriada.
+* O gamepad não possui eventos, é necessário executar uma função periodicamente para fazer a leitura dos botões pressionados.
+* As animações precisam ser construídas discretamente desenhando cada frame na tag canvas
