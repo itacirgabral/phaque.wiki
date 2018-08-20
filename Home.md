@@ -3,7 +3,6 @@ Esta é a documentação do projeto [phaque](https://github.com/itacirgabral/pha
 
 ## Setup
 * index.html
-* fullscreen.js
 * mainloop.js
 
 ## GUI
