@@ -15,7 +15,7 @@ const vertexCoordinates = new Float32Array([
   -0.5 / scl, 1.0 / scl, -0.5 / scl, 1        // 7
 ])
 ```
-De forma esquemática podemos enxergar os vértices da seguinte forma:
+De forma esquemática podemos enxergar os vértices na sequência:
 ![cubo](img/cubo.jpg "cubo")
 
 ```javascript
@@ -37,4 +37,4 @@ const vertexData = new Float32Array([
   5
 ])
 ```
-O sólido é composto utilizando a notação de [Triangle Strip](https://en.wikipedia.org/wiki/Triangle_strip).
+O sólido é composto utilizando a notação [Triangle Strip](https://en.wikipedia.org/wiki/Triangle_strip).
