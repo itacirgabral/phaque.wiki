@@ -8,27 +8,33 @@ let snapad
 let scene
 let hand
 
-const _gl = (function * () {
-  while (true) {
-    // pause-resume generator
-    yield
+// make *loop to rAF
+const ml = ( _ => {
+  const gen = function * () {
+    while (true) {
+      // pause-resume generator
+      yield
 
-    // read gamepad
-    snapad = gamepad()
+      // read gamepad
+      snapad = gamepad()
 
-    // articulate interface
-    scene = framer()
-    hand = scene(snapad)
+      // articulate interface
+      scene = framer()
+      hand = scene(snapad)
 
-    // webgl draw
-    drawgl(hand)
+      // webgl draw
+      drawgl(hand)
 
-    // loop
-    window.requestAnimationFrame(gl)
+      // loop
+      window.requestAnimationFrame(ml)
+    }
   }
+  
+  const _ml = gen()
+  _ml.next()
+  
+  return e => _ml.next(e)
 })()
-_gl.next()
-const gl = _gl.next.bind(_gl)
 ```
 
 `snapad` é uma leitura da configuração que se encontra o gamepad. `scene` é uma função que interpreta os estados da interface de controle do gamepad em uma nova configuração de mãos. `hand` é um json que representa as posições e ângulos das falanges de uma mão e será desenhando na tag canvas pela função `drawgl`.
