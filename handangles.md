@@ -16,7 +16,7 @@ O trabalho principal deste projeto é transforma um conjunto de ângulos num mod
 ```
 
 ## Mãos
-Uma mão é composta por um vetor com 5 dedos, sua quiralidade (direita ou esquerda), sua posição no espaço, seu ângulo de rotação do pulso (spin) e a latitude e longitude que o pulso aponta.
+Uma mão é composta por um vetor com 5 dedos, sua quiralidade (direita ou esquerda), sua posição no espaço, seu ângulo de rotação do pulso (spin) e a latitude (fi) e longitude (teta) que o pulso aponta.
 ```json
 {
   "chirlt": 1,
