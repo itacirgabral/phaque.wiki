@@ -5,12 +5,12 @@ O trabalho principal deste projeto é transforma um conjunto de ângulos num mod
 ![ni](img/ni.jpg "Ni")
 ```json
 {
-  name: 'index',
-  angles: {
-    alpha: 0,
-    beta: 0,
-    gamma: 0,
-    eta: 0
+  "name": "index",
+  "angles": {
+    "alpha": 0,
+    "beta": 0,
+    "gamma": 0,
+    "eta": 0
   }
 }
 ```
