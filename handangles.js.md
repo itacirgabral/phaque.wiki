@@ -29,4 +29,5 @@ Uma mão é composta por um vetor com 5 dedos, sua quiralidade (direita ou esque
     "z": 0
   },
   "fingers": []
+}
 ```
