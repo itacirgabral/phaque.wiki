@@ -5,14 +5,14 @@ Cada instância do sólido regular é construída através de dois aquivos. O `v
 const scl = 10.0 // scale factor
 
 const vertexCoordinates = new Float32Array([
-  0.375 / scl, 0.75 / scl, 0.375 / scl, 1,
-  0.375 / scl, -0.75 / scl, 0.375 / scl, 1,
-  -0.375 / scl, -0.75 / scl, 0.375 / scl, 1,
-  -0.375 / scl, 0.75 / scl, 0.375 / scl, 1,
-  0.5 / scl, 1.0 / scl, -0.5 / scl, 1,
-  0.5 / scl, -1.0 / scl, -0.5 / scl, 1,
-  -0.5 / scl, -1.0 / scl, -0.5 / scl, 1,
-  -0.5 / scl, 1.0 / scl, -0.5 / scl, 1
+  0.375 / scl, 0.75 / scl, 0.375 / scl, 1,    // 0
+  0.375 / scl, -0.75 / scl, 0.375 / scl, 1,   // 1
+  -0.375 / scl, -0.75 / scl, 0.375 / scl, 1,  // 2
+  -0.375 / scl, 0.75 / scl, 0.375 / scl, 1,   // 3
+  0.5 / scl, 1.0 / scl, -0.5 / scl, 1,        // 4
+  0.5 / scl, -1.0 / scl, -0.5 / scl, 1,       // 5
+  -0.5 / scl, -1.0 / scl, -0.5 / scl, 1,      // 6
+  -0.5 / scl, 1.0 / scl, -0.5 / scl, 1        // 7
 ])
 ```
 ```javascript
@@ -34,3 +34,5 @@ const vertexData = new Float32Array([
   5
 ])
 ```
+De forma esquemática podemos enxergar os vértices da seguinte forma:
+![cubo](img/cubo.jpg "cubo")
