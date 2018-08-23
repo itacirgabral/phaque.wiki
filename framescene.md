@@ -26,3 +26,25 @@ const mkScene = handlers => snapad => {
   return hand
 }
 ```
+Exemplo de configuração:
+```javascript
+const handleResetAll = {
+  key: 'reset',
+  sensor: mkhs(() => {
+    hand.spin = 0
+    hand.phi = 0
+    hand.theta = 0
+    hand.currentFinger.id = 0
+    hand.currentFinger.editing = false
+    hand.fingers.forEach(e => {
+      e.angles.alpha = 0
+      e.angles.beta = 0
+      e.angles.gamma = 0
+      e.angles.eta = 0
+    })
+    currentRender = 0
+    currentFinger = 0
+    console.log(`reset all`)
+  })
+}
+```
