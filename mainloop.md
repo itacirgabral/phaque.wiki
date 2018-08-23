@@ -4,6 +4,10 @@
 * As animações precisam ser construídas discretamente desenhando cada frame na tag canvas
 
 ```javascript
+import gamepad from './razer.js'
+import framer from './framescene.js'
+import drawgl from './webgl.js'
+
 let snapad
 let scene
 let hand
