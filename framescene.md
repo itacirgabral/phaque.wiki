@@ -58,6 +58,8 @@ Cena em que se escolhe qual dos dedos está selecionado. Dela podemos editar os 
 | out | cena `aimHand` |
 | antiClockWise | dedo à anti horário |
 | clockWise | dedo à horário |
+| imgInc | altera a imagem |
+| imgDec | desaltera a imagem |
 | save | baixa json |
 | resetAll | reinicia |
 
