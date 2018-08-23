@@ -1,2 +1,17 @@
 O arquivo `framescene.js` é responsável pela interface de interação com o usuário através do gamepad, em cada cena o conjunto de botões acionados podem disparar eventos diferentes daqueles pelos mesmos botões em outra cena, especificamente alguns eventos são responsáveis por levar a interface para cenas diferentes e outros por definir alguns atributos necessários para a renderização.
 
+Há 3 cenas: `pickFinger`, `snailFinger` e `aimHand`. Que são armazenadas num vetor e exportado aquele elemento do índice igual a `currentRender`. O [loop principal](mainloop), várias vezes por segundo, passa como parâmetro uma leitura do gamepad e espera como retorno um [conjunto de ângulos e posições](handangles).
+
+## MaKe Holder Sensor
+Optou-se por disparar o evento de apertar ao se soltar o botão, com as altas taxas de atualização provavelmente o evento seria disparado várias vezes mesmo num clique rápido para um humano.
+```javascript
+function mkhs (callback) {
+  let lastSignal = false
+  return function holderSensor (signal) {
+    if (lastSignal && !signal) {
+      callback()
+    }
+    lastSignal = signal
+  }
+}
+```
