@@ -16,7 +16,7 @@ function mkhs (callback) {
 }
 ```
 
-## framer
+## Framer
 A função a seguir, apesar de pequena, é a principal. Ela espera um vetor de configuração, contendo um botão a ser esperado e uma função a ser executada com o valor deste botão, e uma leitura do gamepad.
 ```javascript
 const mkScene = handlers => snapad => {
