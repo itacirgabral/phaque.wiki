@@ -10,8 +10,8 @@ const hadChanged = list => hand => Object.keys(list)
 ```
 É utilizado pare evitar que as matrizes que não sofreram alteração sejam carregadas na memória de vídeo. Por exemplo, quando está editando um dos dedos, a matriz dos outros dedos e da direção do pulso não se modificam.
 ```javascript
-// checkpads[0] valor inicial 
-checkPads.push(hadChanged({chirlt: 0, eta: Infinity, gamma: Infinity}))
+// valor inicial 
+checkAimSpin = hadChanged({theta: Infinity, phi: Infinity, spin: Infinity})
 // (...)
 if (checkAimSpin(hand)) {
   aimSpin.updater(hand)
