@@ -75,7 +75,7 @@ Cena em que botões analógicos são usados para configurar os ângulos de um de
 | resetAll | reinicia |
 
 ## `aimHand`
-Cena em que a direção que a mão aponta é definida
+Cena em que a direção que a mão aponta é definida.
 
 | botão | descrição |
 | --- | --- |
