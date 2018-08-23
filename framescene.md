@@ -52,7 +52,7 @@ const handleResetAll = {
 ## `pickFinger`
 Cena em que se escolhe qual dos dedos está selecionado. Dela podemos editar os ângulos o dedo específico ou a direção que o pulso aponta.
 | botão | descrição |
-|---|---|
+| --- | --- |
 | in |  |
 | out |  |
 | antiClockWise |  |
