@@ -53,9 +53,11 @@ const handleResetAll = {
 Cena em que se escolhe qual dos dedos está selecionado. Dela podemos editar os ângulos o dedo específico ou a direção que o pulso aponta.
 | botão | descrição |
 | --- | --- |
-| in |  |
-| out |  |
-| antiClockWise |  |
-| clockWise |  |
-| handleSave |  |
-handleResetAll
+| in | cena `snailFinger` |
+| out | cena `aimHand` |
+| antiClockWise | dedo à anti horário |
+| clockWise | dedo á horário |
+| Save | baixa json |
+| ResetAll | reinicia |
+
+
