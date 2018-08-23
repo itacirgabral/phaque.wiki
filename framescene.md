@@ -52,18 +52,25 @@ const handleResetAll = {
 ## `pickFinger`
 Cena em que se escolhe qual dos dedos está selecionado. Dela podemos editar os ângulos o dedo específico ou a direção que o pulso aponta.
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
 | botão | descrição |
 | --- | --- |
 | in | cena `snailFinger` |
 | out | cena `aimHand` |
 | antiClockWise | dedo à anti horário |
-| clockWise | dedo á horário |
+| clockWise | dedo à horário |
 | Save | baixa json |
 | ResetAll | reinicia |
 
+## `snailFinger`
+Cena em que botões analógicos são usados para configurar os ângulos de um dedo.
+
+| botão | descrição |
+| --- | --- |
+| out | cena `pickFinger` |
+| alpha | recolhe alpha |
+| beta | recolhe beta |
+| gamma | recolhe gamma |
+| eta | recolhe eta |
+| Save | baixa json |
+| ResetAll | reinicia |
 
