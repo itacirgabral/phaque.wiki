@@ -58,8 +58,8 @@ Cena em que se escolhe qual dos dedos está selecionado. Dela podemos editar os 
 | out | cena `aimHand` |
 | antiClockWise | dedo à anti horário |
 | clockWise | dedo à horário |
-| Save | baixa json |
-| ResetAll | reinicia |
+| save | baixa json |
+| resetAll | reinicia |
 
 ## `snailFinger`
 Cena em que botões analógicos são usados para configurar os ângulos de um dedo.
@@ -71,6 +71,19 @@ Cena em que botões analógicos são usados para configurar os ângulos de um de
 | beta | recolhe beta |
 | gamma | recolhe gamma |
 | eta | recolhe eta |
-| Save | baixa json |
-| ResetAll | reinicia |
+| save | baixa json |
+| resetAll | reinicia |
 
+## `aimHand`
+Cena em que a direção que a mão aponta é definida
+
+| botão | descrição |
+| --- | --- |
+| in | cena `pickFinger` |
+| clockWise | mão direita |
+| antiClockWise | mão esquerda |
+| theta | recolhe theta |
+| phi | recolhe phi |
+| spin | recolhe spin |
+| save | baixa json |
+| reset | reinicia direção do pulso|
