@@ -8,6 +8,7 @@ aimSpin.updater(hand)
 gl.uniformMatrix4fv(gl.uni.aimSpin, false, aimSpin.matrix)
 ```
 UNITÁRIA
+COLUNA MAIOR
 
 ## aimSpin
 asdf
