@@ -20,8 +20,6 @@ A linguagem glsl usa a notação matricial onde as colunas são indexadas primei
 const matriz = [a, d, g, b, e, h, c, f, i]
 ```
 
-UNITÁRIA
-
 ## aimSpin
 asdf
 
