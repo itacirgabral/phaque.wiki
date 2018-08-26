@@ -10,6 +10,7 @@ precision lowp float;
 
 out vec4 outColor;
 in vec4 color;
+
 void main() {
   outColor = color;
 }`
@@ -21,11 +22,11 @@ export default FSHADER_SOURCE
 
 ```javascript
 const VSHADER_SOURCE = `#version 300 es
+
 uniform int currentFinger;
 uniform bool fingerEditing;
-out vec4 color;
 
-/(...)
+out vec4 color;
 
 void main() {
   if (vertex.z > 0.0) {
