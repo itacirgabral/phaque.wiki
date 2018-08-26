@@ -1,4 +1,4 @@
-As matrizes são geradas pelo processador na memória comum e depois são carregadas para a memória de vídeo. São 15 matrizes para as falanges e uma para o pulso.
+As matrizes são geradas pelo processador na memória comum e depois são carregadas para a memória de vídeo. São 15 matrizes para as falanges e uma para o pulso. Cada módulo exporta um objeto que contem a função que atualiza a matriz para os novos ângulos fornecidos como parâmetro e a matriz gerada.
 
 ```javascript
 // funçao que atualiza a matriz
@@ -20,6 +20,8 @@ A linguagem glsl usa a notação matricial onde as colunas são indexadas primei
 const matriz = [a, d, g, b, e, h, c, f, i]
 ```
 
+## tilt
+As falanges medianas e externas possuem apenas um eixo de movimento, `alfa` ou `beta`. As falanges da base possuem movimento no mesmo eixo, `gamma`, e também lateral, `eta`. Além disto o polegar possui uma inclinação e uma rotação extra.
 
 ## aimSpin
 O movimento do pulso carrega consigo toda a mão, consequentemente todos os dedos. Esta matriz é aplicada para todos os vértices de todos os sólidos que representam as falanges. São dois movimentos compostos, um de giro do pulso, feito por uma matriz de rotação no eixo z, definido pela variável `spin`. Depois se aplica uma matriz de rotação sob um eixo arbitrário, que é construído com as variáveis `theta` e `phi.
@@ -42,5 +44,3 @@ const updater = function updater ({theta, phi, spin}) {
 export {matrix, updater}
 
 ```
-
-## tilt
