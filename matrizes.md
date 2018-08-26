@@ -32,61 +32,6 @@ for (let i = 0; i < 15; i++) {
     0.0, 0.0, 1.0
   ]))
 }
-
-const mkThumbEtaGammaUpdater = idx => ({chirlt, eta, gamma}) => {
-  const ce = Math.cos(eta)
-  const se = Math.sin(eta)
-  const cg = Math.cos(gamma)
-  const sg = Math.sin(gamma)
-
-  // Eta * Gamma
-  const a = []
-  a[0] = ce
-  a[1] = se
-  a[2] = 0
-  a[3] = -se * cg
-  a[4] = ce * cg
-  a[5] = sg
-  a[6] = se * sg
-  a[7] = -ce * sg
-  a[8] = cg
-
-  const chiPI4 = chirlt * Math.PI / 4
-  const cPI4 = Math.cos(chiPI4)
-  const sPI4 = Math.sin(chiPI4)
-  // rotY * E * G
-  const b = []
-  b[0] = cPI4 * a[0] + sPI4 * a[2]
-  b[1] = a[1]
-  b[2] = -sPI4 * a[0] + cPI4 * a[2]
-  b[3] = cPI4 * a[3] + sPI4 * a[5]
-  b[4] = a[4]
-  b[5] = -sPI4 * a[3] + cPI4 * a[5]
-  b[6] = cPI4 * a[6] + sPI4 * a[8]
-  b[7] = a[7]
-  b[8] = -sPI4 * a[6] + cPI4 * a[8]
-
-  // rotZ * rotY * E * G
-  matrixes[idx][0] = cPI4 * b[0] - sPI4 * b[1]
-  matrixes[idx][1] = sPI4 * b[0] + cPI4 * b[1]
-  matrixes[idx][2] = b[2]
-  matrixes[idx][3] = cPI4 * b[3] - sPI4 * b[4]
-  matrixes[idx][4] = sPI4 * b[3] + cPI4 * b[4]
-  matrixes[idx][5] = b[5]
-  matrixes[idx][6] = cPI4 * b[6] - sPI4 * b[7]
-  matrixes[idx][7] = sPI4 * b[6] + cPI4 * b[7]
-  matrixes[idx][8] = b[8]
-}
-
-const mkBetaUpdater = idx => ({beta}) => {
-  const cb = Math.cos(beta)
-  const sb = Math.sin(beta)
-  matrixes[idx][4] = cb
-  matrixes[idx][5] = sb
-  matrixes[idx][7] = -sb
-  matrixes[idx][8] = cb
-}
-
 const mkAlphaUpdater = idx => ({alpha}) => {
   const ca = Math.cos(alpha)
   const sa = Math.sin(alpha)
@@ -97,9 +42,8 @@ const mkAlphaUpdater = idx => ({alpha}) => {
 }
 
 const updateres = []
-updateres.push(mkThumbEtaGammaUpdater(0))
-updateres.push(mkBetaUpdater(1))
-updateres.push(mkAlphaUpdater(2))
+// (...)
+updateres[14] = mkAlphaUpdater(14)
 
 ```
 
