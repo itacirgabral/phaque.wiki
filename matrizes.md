@@ -20,7 +20,27 @@ A linguagem glsl usa a notação matricial onde as colunas são indexadas primei
 const matriz = [a, d, g, b, e, h, c, f, i]
 ```
 
+
 ## aimSpin
-asdf
+O movimento do pulso carrega consigo toda a mão, consequentemente todos os dedos. Esta matriz é aplicada para todos os vértices de todos os sólidos que representam as falanges. São dois movimentos compostos, um de giro do pulso, feito por uma matriz de rotação no eixo z, definido pela variável `spin`. Depois se aplica uma matriz de rotação sob um eixo arbitrário, que é construído com as variáveis `theta` e `phi.
+
+
+```javascript
+const updater = function updater ({theta, phi, spin}) {
+  rotZ(spin)                 // Cria matrixRotZ
+  thetaPhi2AU({theta, phi})  // Determina ângulo A e eixo U
+  rotAU()                    // Cria matrixRotAU
+
+  /* multiplicação esquemática
+  **
+  ** matrix = matrixRotAU * matrixRotZ
+  **
+  */
+
+}
+
+export {matrix, updater}
+
+```
 
 ## tilt
