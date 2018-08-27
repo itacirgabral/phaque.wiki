@@ -74,8 +74,7 @@ for (let i = 0; i < 15; i++) {
   gl.uni.tilt[i] = gl.getUniformLocation(gl.exe, `tilt[${i}]`)
 }
 ```
-
-Por último a função de desenho é exportada:
+Se houver [alterações](hadChanged) nas variáveis globais, elas serão atualizadas com `gl.uniform` específicos para cada tipo de dados. São estas variáveis que o usuário controle pelo gamepad. Por último a função de desenho é exportada:
 
 ```javascript
 gl.draw = function gldraw () {
@@ -89,5 +88,4 @@ export default function (hand) {
     gl.draw()
   }
 }
-```
 ```
