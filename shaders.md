@@ -96,4 +96,4 @@ export default VSHADER_SOURCE
 
 ```
 
-![falanges](/img/pads.jpg "falanges")
+![falanges](img/pads.jpg "falanges")
