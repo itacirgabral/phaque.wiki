@@ -49,3 +49,8 @@ void main() {
 
 export default VSHADER_SOURCE
 ```
+
+## Movimentos compostos
+A movimentação da base dos dedos levam junto todas as falanges subsequentes. A maneira tradicional de se fazer isto é criar uma matriz composta que traduz todos os movimentos, assim se a falange da base mudar de posição as matrizes das falanges subsequentes também se alteram e deve ser atualizadas. Aqui optou-se por cada matriz se restringir aos movimentos da sua falange e produzir a composição de movimentos no shader.
+```javascript
+``'
