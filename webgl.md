@@ -43,3 +43,34 @@ gl.vertexAttribPointer(gl.att.label, 1, gl.FLOAT, false, vertexSequence.BYTES_PE
 gl.useProgram(gl.exe)
 gl.bindVertexArray(gl.vao)
 ```
+
+O ponteiro para todas as variáveis globais são salvos para depois serem usados para alocar novos dados:
+
+```javascript
+gl.uni = {}
+
+gl.uni.vertexCoordinates = gl.getUniformLocation(gl.exe, `vertexCoordinates`)
+gl.uniform3fv(gl.uni.vertexCoordinates, vertexCoordinates)
+
+gl.uni.padHeight = gl.getUniformLocation(gl.exe, `padHeight`)
+gl.uniform1fv(gl.uni.padHeight, padHeight)
+
+gl.uni.shiftPad = gl.getUniformLocation(gl.exe, `shiftPad`)
+gl.uniform2fv(gl.uni.shiftPad, shiftPad)
+
+gl.uni.currentFinger = gl.getUniformLocation(gl.exe, `currentFinger`)
+gl.uniform1i(gl.uni.currentFinger, 0)
+
+gl.uni.fingerEditing = gl.getUniformLocation(gl.exe, `fingerEditing`)
+gl.uniform1i(gl.uni.fingerEditing, 0)
+
+gl.uni.chirlt = gl.getUniformLocation(gl.exe, `chirlt`)
+gl.uniform1f(gl.uni.chirlt, 1.0)
+
+gl.uni.aimSpin = gl.getUniformLocation(gl.exe, 'aimSpin')
+
+gl.uni.tilt = []
+for (let i = 0; i < 15; i++) {
+  gl.uni.tilt[i] = gl.getUniformLocation(gl.exe, `tilt[${i}]`)
+}
+```
