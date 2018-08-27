@@ -99,4 +99,4 @@ export default VSHADER_SOURCE
 
 ![falanges](img/pads.jpg "falanges")
 
-`gl_InstanceID` é uma variável mantida pela api que identifica qual instância a função `main` está sendo executada. Foram feitas 15 instâncias, uma para cada falange, cada uma possui 14 vértices, produzindo 210 `label`s.
+`gl_InstanceID` é uma variável mantida pela api que identifica qual instância a função `main` está sendo executada. Foram feitas 15 instâncias, uma para cada falange.
