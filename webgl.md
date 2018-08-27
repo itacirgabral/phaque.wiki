@@ -74,3 +74,20 @@ for (let i = 0; i < 15; i++) {
   gl.uni.tilt[i] = gl.getUniformLocation(gl.exe, `tilt[${i}]`)
 }
 ```
+
+Por último a função de desenho é exportada:
+
+```javascript
+gl.draw = function gldraw () {
+  gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT)
+  gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 14, 15)
+}
+
+export default function (hand) {
+  // (...)
+  if (needDraw) {
+    gl.draw()
+  }
+}
+```
+```
