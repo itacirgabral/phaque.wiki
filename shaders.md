@@ -52,5 +52,48 @@ export default VSHADER_SOURCE
 
 ## Movimentos compostos
 A movimentação da base dos dedos levam junto todas as falanges subsequentes. A maneira tradicional de se fazer isto é criar uma matriz composta que traduz todos os movimentos, assim se a falange da base mudar de posição as matrizes das falanges subsequentes também se alteram e deve ser atualizadas. Aqui optou-se por cada matriz se restringir aos movimentos da sua falange e produzir a composição de movimentos no shader.
+
 ```javascript
-``'
+const VSHADER_SOURCE = `#version 300 es
+
+in vec3 label;
+uniform vec3 vertexCoordinates[8];
+
+uniform float padHeight[15];
+uniform vec2 shiftPad[5];
+
+uniform float chirlt;
+uniform mat3 aimSpin;
+uniform mat3 tilt[15];
+
+void main() {
+  vec3 vertex = vertexCoordinates[int(label)];
+  
+  int finger = gl_InstanceID / 3;
+  int pad = gl_InstanceID - 3 * finger;
+  switch (pad) {
+    case 2:
+      vertex.y = vertex.y + padHeight[3 * finger + 2] / 2.0;
+      vertex = tilt[3 * finger + 2] * vertex;
+      vertex.y = vertex.y + padHeight[3 * finger + 1] / 2.0;
+    case 1:
+      vertex.y = vertex.y + padHeight[3 * finger + 1] / 2.0;
+      vertex = tilt[3 * finger + 1] * vertex;
+      vertex.y = vertex.y + padHeight[3 * finger + 0] / 2.0;
+    case 0:
+      vertex.y = vertex.y + padHeight[3 * finger + 0] / 2.0;
+      vertex = tilt[3 * finger] * vertex;
+      vertex.x = vertex.x - chirlt * shiftPad[finger].x;
+      vertex.y = vertex.y + shiftPad[finger].y;
+  }
+
+  vertex = aimSpin * vertex;
+
+  gl_Position = vec4(vertex.xy / (0.25 * vertex.z + 1.0), vertex.z, 1.0);
+}`
+
+export default VSHADER_SOURCE
+
+```
+
+![falanges](/img/pads.jpg "falanges")
