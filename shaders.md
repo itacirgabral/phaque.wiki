@@ -71,6 +71,7 @@ void main() {
   
   int finger = gl_InstanceID / 3;
   int pad = gl_InstanceID - 3 * finger;
+
   switch (pad) {
     case 2:
       vertex.y = vertex.y + padHeight[3 * finger + 2] / 2.0;
