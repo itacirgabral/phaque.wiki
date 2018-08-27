@@ -1,4 +1,4 @@
-Glsl é uma linguagem similar ao C que possui tipos nativos para vetores e matrizes quadradas de até 4 dimensões, além de modificadores que determinam a localização e o acesso nos estágios do processamento gráfico. As variáveis com modificador `uniform` estão disponíveis para todas as threads, as variáveis com modificados `in` ou `out` encaminham dados através dos estágios de execução. Na geometria do projeto foi utilizada 210 `label`s (14 vértices x 15 `gl_InstanceID`).
+Glsl é uma linguagem similar ao C que possui tipos nativos para vetores e matrizes quadradas de até 4 dimensões, além de modificadores que determinam a localização e o acesso nos estágios do processamento gráfico. As variáveis com modificador `uniform` estão disponíveis para todas as threads, as variáveis com modificados `in` ou `out` encaminham dados através dos estágios de execução.
 
 ## Fragment
 Responsável por colorir os pixel, aqui este shader possui muito pouco trabalho. Ele recebe a variável `color` do estágio anterior, que é uma interpolação da variável retornado pelo shader de vértice, e aplica este mesmo valor na variável de saída.
@@ -97,3 +97,5 @@ export default VSHADER_SOURCE
 ```
 
 ![falanges](img/pads.jpg "falanges")
+
+`gl_InstanceID` é uma variável mantida pela api que identifica qual instância a função `main` está sendo executada. Foram feitas 15 instâncias, uma para cada falange, cada uma possui 14 vértices, produzindo 210 `label`s.
