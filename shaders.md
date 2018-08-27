@@ -1,7 +1,7 @@
-Glsl é uma linguagem similar ao C que possui tipos nativos para vetores e matrizes quadradas de até 4 dimensões, além de modificadores que determinam a localização e o acesso nos estágios do processamento gráfico. As variáveis com modificador `uniform` estão disponíveis para todas as threads, na geometria do projeto foi utilizada 210 `label`s (14 vértices x 15 `gl_InstanceID`).
+Glsl é uma linguagem similar ao C que possui tipos nativos para vetores e matrizes quadradas de até 4 dimensões, além de modificadores que determinam a localização e o acesso nos estágios do processamento gráfico. As variáveis com modificador `uniform` estão disponíveis para todas as threads, as variáveis com modificados `in` ou `out` encaminham dados através dos estágios de execução. Na geometria do projeto foi utilizada 210 `label`s (14 vértices x 15 `gl_InstanceID`).
 
 ## Fragment
-Responsável por colorir os pixel, este shader aqui possui muito pouco trabalho. Ele recebe a variável `color` do estágio anterior, que é uma interpolação da mesma variável retornado pelo shader de vértice, e aplica este mesmo valor na variável de saída.
+Responsável por colorir os pixel, aqui este shader possui muito pouco trabalho. Ele recebe a variável `color` do estágio anterior, que é uma interpolação da variável retornado pelo shader de vértice, e aplica este mesmo valor na variável de saída.
 
 
 ```javascript
@@ -19,6 +19,7 @@ export default FSHADER_SOURCE
 ```
 
 ## Vertex
+O shader de vértice é responsável por calcular a geometria dos triângulos operando transformações em seus vértices, no trecho abaixo está parte do código responsável por selecionar a cor e a passar para os próximos estágios.
 
 ```javascript
 const VSHADER_SOURCE = `#version 300 es
