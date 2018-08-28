@@ -1,9 +1,7 @@
 # Bem vindo à wiki da Phalanx Query
 Esta é a documentação do projeto [phaque](https://github.com/itacirgabral/phaque)
 
-<video  autoplay controls loop="loop">
-  <source src="https://github.com/itacirgabral/phaque/wiki/demo.mp4" type="video/mp4" />
-</video>
+<video src="demo.mp4" autoplay controls preload loop="loop"></video>
 
 ## Setup
 * index.html
